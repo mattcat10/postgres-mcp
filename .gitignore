@@ -3,3 +3,5 @@ dist
 graphs_output
 seed_db
 node_modules
+
+.DS_Store
